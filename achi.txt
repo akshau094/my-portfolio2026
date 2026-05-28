@@ -1,0 +1,125 @@
+1. 𝐈’𝐦 𝐫𝐞𝐚𝐥𝐥𝐲 𝐡𝐚𝐩𝐩𝐲 𝐭𝐨 𝐬𝐡𝐚𝐫𝐞 𝐬𝐨𝐦𝐞𝐭𝐡𝐢𝐧𝐠 𝐬𝐩𝐞𝐜𝐢𝐚𝐥 𝐭𝐨𝐝𝐚𝐲. Recently, I got the opportunity to 𝐫𝐞𝐩𝐫𝐞𝐬𝐞𝐧𝐭 𝐦𝐲 𝐛𝐫𝐚𝐧𝐜𝐡 at the Technical Hackathon during 𝐀𝐬𝐡𝐰𝐚𝐦𝐞𝐝𝐡 𝟐𝟎𝟐𝟔 at Priyadarshani College of Engineering.
+
+Representing my branch on such a competitive technical platform is truly an honor.
+
+🔥 Project Overview – 𝐅𝐢𝐫𝐞𝐕𝐢𝐬𝐢𝐨𝐧
+At this hackathon, we built 𝐅𝐢𝐫𝐞𝐕𝐢𝐬𝐢𝐨𝐧: 𝐀 𝐅𝐢𝐫𝐞 𝐃𝐞𝐭𝐞𝐜𝐭𝐢𝐨𝐧 & 𝐀𝐮𝐭𝐨-𝐑𝐞𝐩𝐨𝐫𝐭 𝐆𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧 𝐒𝐲𝐬𝐭𝐞𝐦.
+
+Recent incidents like the Ajit Dada plane crash highlight one key issue — many investigations rely only on limited data like a black box. But what about fire incidents where there’s no proper recording or clear evidence of what really happened?
+
+𝑯𝒂𝒓 𝒔𝒂𝒂𝒍 𝒂𝒊𝒔𝒆 𝒃𝒂𝒉𝒖𝒕 𝒔𝒆 𝒇𝒊𝒓𝒆 𝒊𝒏𝒄𝒊𝒅𝒆𝒏𝒕𝒔 𝒉𝒐𝒕𝒆 𝒉𝒂𝒊𝒏 𝒋𝒂𝒉𝒂𝒏 𝒏𝒂 𝒑𝒓𝒐𝒑𝒆𝒓 𝒓𝒆𝒄𝒐𝒓𝒅𝒊𝒏𝒈 𝒉𝒐𝒕𝒊 𝒉𝒂𝒊 𝒂𝒖𝒓 𝒏𝒂 𝒉𝒊 𝒄𝒍𝒆𝒂𝒓 𝒊𝒏𝒗𝒆𝒔𝒕𝒊𝒈𝒂𝒕𝒊𝒐𝒏 𝒅𝒂𝒕𝒂 𝒎𝒊𝒍𝒕𝒂 𝒉𝒂𝒊 𝒌𝒊 𝒂𝒂𝒈 𝒌𝒂𝒊𝒔𝒆 𝒍𝒂𝒈𝒊 𝒂𝒖𝒓 𝒌𝒊𝒔 𝒘𝒂𝒋𝒂𝒉 𝒔𝒆 𝒍𝒂𝒈𝒊.
+𝑯𝒖𝒎 𝒆𝒗𝒆𝒏𝒕 𝒌𝒐 𝒉𝒐𝒏𝒆 𝒔𝒆 𝒉𝒂𝒎𝒆𝒔𝒉𝒂 𝒓𝒐𝒌 𝒏𝒂𝒉𝒊 𝒔𝒂𝒌𝒕𝒆, 𝒍𝒆𝒌𝒊𝒏 𝒖𝒔𝒌𝒂 𝒆𝒙𝒂𝒄𝒕 𝒄𝒂𝒖𝒔𝒆 𝒂𝒖𝒓 𝒊𝒏𝒕𝒆𝒏𝒔𝒊𝒕𝒚 𝒔𝒂𝒎𝒂𝒋𝒉𝒏𝒂 𝒑𝒐𝒔𝒔𝒊𝒃𝒍𝒆 𝒉𝒂𝒊 — 𝒂𝒏𝒅 𝒕𝒉𝒂𝒕’𝒔 𝒘𝒉𝒆𝒓𝒆 *𝑭𝒊𝒓𝒆𝑽𝒊𝒔𝒊𝒐𝒏* 𝒄𝒐𝒎𝒆𝒔 𝒊𝒏.
+
+How FireVision Works 
+1. Python
+2. OpenCV
+3. YOLO (You Only Look Once) object 
+detection model. we trained our YOLO model on 𝟏𝟎𝟎𝟎+ 𝐟𝐢𝐫𝐞 𝐢𝐦𝐚𝐠𝐞𝐬 𝐝𝐚𝐭𝐚𝐬𝐞𝐭𝐬 with different intensity levels and scenarios.
+
+𝐒𝐲𝐬𝐭𝐞𝐦 𝐤𝐲𝐚 𝐤𝐚𝐫𝐭𝐚 𝐡𝐚𝐢?
+ 1. Within seconds fire detect karta hai.
+ 2. Fire ki intensity level identify karta hai.
+ 3. Real-time image capture karta hai.
+ 4. Automatically detailed report generate
+ karta hai (with images & description).
+
+Jab bhi fire detect hoti hai, system instantly auto-report generate karta hai — jo investigation aur safety teams ke liye kaafi useful ho sakta hai.
+
+🚨 Future Scope
+Software se aage badhte hue, hum is system ko future mein CCTV aur industrial monitoring systems ke saath hardware level par integrate karna chahte hain.
+
+𝐆𝐨𝐚𝐥 𝐲𝐞𝐡 𝐡𝐚𝐢 𝐤𝐢:
+* Emergency services ko quick alert mile.
+* Investigation ke liye structured digital evidence available ho.
+
+Because in many cases, 
+𝐰𝐞 𝐚𝐫𝐞 𝐧𝐨𝐭 𝐥𝐢𝐦𝐢𝐭𝐞𝐝 𝐛𝐲 𝐢𝐝𝐞𝐚𝐬 — 𝐰𝐞 𝐚𝐫𝐞 𝐥𝐢𝐦𝐢𝐭𝐞𝐝 𝐛𝐲 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐢𝐦𝐩𝐥𝐞𝐦𝐞𝐧𝐭𝐚𝐭𝐢𝐨𝐧. 𝐀𝐧𝐝 𝐰𝐞 𝐛𝐞𝐥𝐢𝐞𝐯𝐞 𝐢𝐧𝐧𝐨𝐯𝐚𝐭𝐢𝐨𝐧 𝐛𝐫𝐢𝐝𝐠𝐞𝐬 𝐭𝐡𝐚𝐭 𝐠𝐚𝐩. 🚀
+
+Grateful for this opportunity, proud of my team, and excited for what’s ahead. 
+
+
+
+2. 𝐖𝐡𝐚𝐭 𝐢𝐟 𝐡𝐞𝐥𝐩 𝐜𝐨𝐮𝐥𝐝 𝐫𝐞𝐚𝐜𝐡 𝐲𝐨𝐮 𝐢𝐧 𝐬𝐞𝐜𝐨𝐧𝐝𝐬? 𝐓𝐡𝐚𝐭 𝐪𝐮𝐞𝐬𝐭𝐢𝐨𝐧 𝐥𝐞𝐝 𝐮𝐬 𝐭𝐨 𝐛𝐮𝐢𝐥𝐝 𝐬𝐨𝐦𝐞𝐭𝐡𝐢𝐧𝐠 𝐦𝐞𝐚𝐧𝐢𝐧𝐠𝐟𝐮𝐥.
+
+I’m excited to share my participation in the 2-Day Hackathon hosted at 𝐏𝐫𝐢𝐲𝐚𝐝𝐚𝐫𝐬𝐡𝐢𝐧𝐢 𝐂𝐨𝐥𝐥𝐞𝐠𝐞 𝐨𝐟 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐢𝐧𝐠 (𝐈𝐨𝐓 𝐁𝐫𝐚𝐧𝐜𝐡), organized by Wide Softech, with industry engagement from 𝐓𝐞𝐜𝐡𝐀𝐥𝐟𝐚 India. 
+
+Collaborating as Team 𝐓𝐞𝐜𝐡𝐒𝐦𝐚𝐫𝐭𝐡 (𝐓𝐀𝟎𝟎𝟐𝟓), we challenged ourselves to solve a real-world problem—how technology can respond instantly in critical safety situations.
+
+𝐓𝐡𝐞 𝐏𝐫𝐨𝐛𝐥𝐞𝐦
+• Emergencies create panic and delay
+• Sharing accurate location takes precious time
+• Many safety tools are reactive, not proactive
+• Quick communication can be the difference between risk and rescue
+
+𝐎𝐮𝐫 𝐒𝐨𝐥𝐮𝐭𝐢𝐨𝐧 — 𝐋𝐢𝐟𝐞 𝐒𝐚𝐟𝐞𝐭𝐲 𝐀𝐬𝐬𝐢𝐬𝐭𝐚𝐧𝐭
+Within 48 hours, we built a demo-ready safety platform, moving from idea to implementation through rapid prototyping, geolocation integration, and continuous refinement. Working under tight constraints strengthened our teamwork and problem-solving skills, while presenting to mentors provided valuable feedback to enhance and scale the solution further.
+
+𝐊𝐞𝐲 𝐇𝐢𝐠𝐡𝐥𝐢𝐠𝐡𝐭𝐬
+• One-Tap SOS System,
+• Instant emergency alerts with live GPS coordinates,
+• Google Maps link via WhatsApp & SMS,
+• Crime Heatmap & Safety Analytics,
+• Data-driven visualization of high-risk areas to enhance awareness,
+• Smart Route Guidance,
+• Real-time safer navigation powered by geolocation,
+• Integrated Emergency Helpline Access,
+• Immediate support at your fingertips,
+• Admin Monitoring Dashboard,
+• Track SOS triggers and user-reported incidents efficiently.
+
+𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐒𝐭𝐚𝐜𝐤
+React (Vite) | Tailwind CSS | React-Leaflet | Framer Motion | Node.js (Express) | MongoDB
+
+Grateful to 𝐏𝐫𝐢𝐲𝐚𝐝𝐚𝐫𝐬𝐡𝐢𝐧𝐢 𝐂𝐨𝐥𝐥𝐞𝐠𝐞 𝐨𝐟 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫𝐢𝐧𝐠 and Widesoftech Pvt Ltd for creating a platform that bridges academia and industry innovation, and special thanks to TechAlfa India for their guidance and industry engagement that helped us build impact-driven technology.
+
+Github : https://lnkd.in/ddXf4cyG
+
+3. 𝐏𝐫𝐨𝐮𝐝 𝐭𝐨 𝐬𝐡𝐚𝐫𝐞 𝐚𝐜𝐡𝐢𝐞𝐯𝐢𝐧𝐠 🏆 𝟔𝐭𝐡 𝐑𝐚𝐧𝐤 – 𝐀𝐁𝐇𝐘𝐔𝐃𝐀𝐘𝐀 𝟐𝟓.𝟎 𝟐𝟒-𝐡𝐨𝐮𝐫 𝐡𝐚𝐜𝐤𝐚𝐭𝐡𝐨𝐧 𝐡𝐨𝐬𝐭𝐞𝐝 𝐛𝐲 𝐈𝐧𝐝𝐢𝐚𝐧 𝐈𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐞 𝐨𝐟 𝐈𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐍𝐚𝐠𝐩𝐮𝐫.
+
+𝐌𝐨𝐝𝐞𝐫𝐧 𝐂𝐚𝐦𝐩𝐮𝐬 𝐏𝐥𝐚𝐜𝐞𝐦𝐞𝐧𝐭 𝐌𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭 𝐒𝐲𝐬𝐭𝐞𝐦 (𝐯𝟐.𝟎) : An AI-driven platform designed to modernize and streamline the complete campus recruitment lifecycle — from eligibility validation to intelligent candidate screening.
+
+🔹 𝐊𝐞𝐲 𝐇𝐢𝐠𝐡𝐥𝐢𝐠𝐡𝐭𝐬
+• 𝐀𝐈-𝐏𝐨𝐰𝐞𝐫𝐞𝐝 𝐂𝐚𝐫𝐞𝐞𝐫 𝐆𝐮𝐢𝐝𝐚𝐧𝐜𝐞
+• 𝐀𝐮𝐭𝐨𝐦𝐚𝐭𝐞𝐝 𝐄𝐥𝐢𝐠𝐢𝐛𝐢𝐥𝐢𝐭𝐲 𝐕𝐚𝐥𝐢𝐝𝐚𝐭𝐢𝐨𝐧
+• 𝐑𝐞𝐚𝐥-𝐓𝐢𝐦𝐞 𝐑𝐞𝐜𝐫𝐮𝐢𝐭𝐦𝐞𝐧𝐭 𝐀𝐧𝐚𝐥𝐲𝐭𝐢𝐜𝐬
+• 𝐒𝐞𝐫𝐯𝐞𝐫𝐥𝐞𝐬𝐬 𝐀𝐏𝐈 𝐀𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞
+• 𝐒𝐜𝐚𝐥𝐚𝐛𝐥𝐞 𝐅𝐮𝐥𝐥-𝐒𝐭𝐚𝐜𝐤 𝐃𝐞𝐩𝐥𝐨𝐲𝐦𝐞𝐧𝐭
+
+Built and delivered a production-ready MVP within 24 hours — engineered for scalability, performance, and real-world institutional impact. Grateful for the experience and motivated to continue building intelligent, high-impact solutions. 
+
+4.𝐌𝐲 𝐓𝐞𝐚𝐦 𝐓𝐄𝐂𝐇 𝐒𝐀𝐀𝐑𝐓𝐇𝐈 𝐍𝐨𝐦𝐢𝐧𝐚𝐭𝐞𝐝 𝐢𝐧 𝐈𝐧𝐭𝐞𝐫𝐧𝐚𝐥 𝐑𝐨𝐮𝐧𝐝 𝐨𝐟 𝐒𝐈𝐇 𝟐𝟎𝟐𝟓!
+
+✨ 𝐃𝐞𝐬𝐜𝐫𝐢𝐩𝐭𝐢𝐨𝐧:
+𝐓𝐞𝐜𝐡 𝐒𝐚𝐚𝐫𝐭𝐡𝐢 𝐡𝐚𝐬 𝐛𝐞𝐞𝐧 𝐬𝐮𝐜𝐜𝐞𝐬𝐬𝐟𝐮𝐥𝐥𝐲 𝐧𝐨𝐦𝐢𝐧𝐚𝐭𝐞𝐝 𝐢𝐧 𝐭𝐡𝐞 𝐢𝐧𝐭𝐞𝐫𝐧𝐚𝐥 𝐫𝐨𝐮𝐧𝐝 𝐨𝐟 𝐒𝐦𝐚𝐫𝐭 𝐈𝐧𝐝𝐢𝐚 𝐇𝐚𝐜𝐤𝐚𝐭𝐡𝐨𝐧 (𝐒𝐈𝐇 𝟐𝟎𝟐𝟓)
+
+We will be working on the 𝐏𝐫𝐨𝐛𝐥𝐞𝐦 𝐒𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 𝐈𝐃: 𝟐𝟓𝟏𝟎𝟒 – 𝐋𝐚𝐧𝐠𝐮𝐚𝐠𝐞 𝐀𝐠𝐧𝐨𝐬𝐭𝐢𝐜 𝐂𝐡𝐚𝐭𝐛𝐨𝐭 under the Smart Education theme. This challenge focuses on building a multilingual chatbot that can seamlessly handle queries in different languages, making student support more inclusive, accessible, and efficient.
+
+
+ 🧠 𝐏𝐫𝐨𝐛𝐥𝐞𝐦 𝐒𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 (𝟐𝟓𝟏𝟎𝟒):
+
+1. Develop a Language Agnostic Chatbot for educational institutions.
+
+2. It support multiple Indian languages (not limited to English).
+
+3. Capable of handling FAQs, student queries, and routine support tasks.
+
+5. Must ensure data privacy, integration with existing systems, and scalability.
+
+5. Should be easily upgradable by student teams for future requirements.
+
+
+👥𝐎𝐮𝐫 𝐓𝐞𝐚𝐦 – 𝐓𝐞𝐜𝐡 𝐒𝐚𝐚𝐫𝐭𝐡𝐢
+Team Leader: Akshay Saitwal
+Members: Shreya Dhomane, Parth Lawhale , Himanshi, Yukta, Purva Sakhare 
+
+
+💡 𝐀𝐛𝐨𝐮𝐭 𝐓𝐞𝐚𝐦 𝐓𝐞𝐜𝐡 𝐒𝐚𝐚𝐫𝐭𝐡𝐢
+Our name reflects both technology and purpose — “𝐓𝐞𝐜𝐡” stands for innovation and modern solutions, while “𝐒𝐚𝐚𝐫𝐭𝐡𝐢” 𝐬𝐲𝐦𝐛𝐨𝐥𝐢𝐳𝐞𝐬 𝐠𝐮𝐢𝐝𝐚𝐧𝐜𝐞, 𝐢𝐧𝐬𝐩𝐢𝐫𝐞𝐝 𝐛𝐲 𝐋𝐨𝐫𝐝 𝐊𝐫𝐢𝐬𝐡𝐧𝐚 𝐚𝐬 𝐭𝐡𝐞 𝐜𝐡𝐚𝐫𝐢𝐨𝐭𝐞𝐞𝐫 𝐢𝐧 𝐌𝐚𝐡𝐚𝐛𝐡𝐚𝐫𝐚𝐭𝐚. Just as a '𝐒𝐚𝐚𝐫𝐭𝐡𝐢' guides with wisdom and strategy, 𝐰𝐞 𝐚𝐢𝐦 𝐭𝐨 𝐡𝐚𝐫𝐧𝐞𝐬𝐬 𝐭𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐲 𝐭𝐨 '𝐡𝐞𝐥𝐩, 𝐢𝐧𝐧𝐨𝐯𝐚𝐭𝐞, 𝐜𝐫𝐞𝐚𝐭𝐞, 𝐚𝐧𝐝 𝐬𝐨𝐥𝐯𝐞 𝐫𝐞𝐚𝐥-𝐰𝐨𝐫𝐥𝐝 𝐩𝐫𝐨𝐛𝐥𝐞𝐦𝐬', 𝐦𝐚𝐤𝐢𝐧𝐠 𝐚 𝐦𝐞𝐚𝐧𝐢𝐧𝐠𝐟𝐮𝐥 𝐢𝐦𝐩𝐚𝐜𝐭 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐨𝐮𝐫 𝐰𝐨𝐫𝐤.
+
+ 🙌 𝐆𝐫𝐚𝐭𝐢𝐭𝐮𝐝𝐞:
+
+A huge thanks to our mentors, faculty, and SIH platform for giving us this opportunity. We’re motivated to innovate and contribute towards accessible education through technology.
+
+5. Selected as a 𝐂𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐨𝐫 𝐚𝐭 𝐄𝐥𝐢𝐭𝐞 𝐂𝐨𝐝𝐞𝐫𝐬 – 𝐄𝐂𝐖𝐨𝐂 𝟐𝟎𝟐𝟔. Ready to build contribute to open source💻.
+As a 𝐂𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐨𝐫 𝐚𝐭 𝐄𝐥𝐢𝐭𝐞 𝐂𝐨𝐝𝐞𝐫𝐬 – 𝐄𝐂𝐖𝐨𝐂 𝟐𝟎𝟐𝟔. It is a proud milestone for me. This journey is about 𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐢𝐨𝐧 🤝, 𝐜𝐨𝐧𝐭𝐢𝐧𝐮𝐨𝐮𝐬 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 📚, and impactful 𝐨𝐩𝐞𝐧-𝐬𝐨𝐮𝐫𝐜𝐞 𝐜𝐨𝐧𝐭𝐫𝐢𝐛𝐮𝐭𝐢𝐨𝐧𝐬 🌍.
+Excited for what’s ahead! 

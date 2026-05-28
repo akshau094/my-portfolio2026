@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshay Saitwal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <canvas id="starsCanvas"></canvas>
+    <div class="nebula"></div>
+    
+    <div class="portfolio-container">
+        <div class="terminal-window" id="terminalWindow">
+            <div class="window-header">
+                <div class="header-left">
+                    <span class="window-dot red"></span>
+                    <span class="window-dot yellow"></span>
+                    <span class="window-dot green"></span>
+                </div>
+                <div class="header-right">
+                    <!-- Language Switching Widget -->
+                    <div class="lang-selector" id="langSelector">
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="hi">HI</button>
+                        <button class="lang-btn" data-lang="mr">MR</button>
+                        <button class="lang-btn" data-lang="es">ES</button>
+                        <button class="lang-btn" data-lang="ja">JA</button>
+                    </div>
+                    <span class="terminal-tag">akshay.dev</span>
+                </div>
+            </div>
+
+            <div class="terminal-grid">
+                <!-- Interactive Badge Panel -->
+                <div class="badge-panel" id="badgePanel">
+                    <div class="badge-wrapper" id="badgeWrapper">
+                        <div class="badge-ribbon" id="badgeRibbon"></div>
+                        <div class="badge-card-container" id="badgeCardContainer">
+                            <div class="badge-card" id="badgeCard">
+                                <div class="card-glow"></div>
+                                <div class="card-glare" id="cardGlare"></div>
+                                <div class="card-clip"></div>
+                                <div class="card-logo">&lt;Akshay /&gt;</div>
+                                <div class="card-photo">
+                                    <img src="developer.jpg" alt="Akshay Saitwal Profile Picture">
+                                </div>
+                                <div class="card-info">
+                                    <h3 class="card-name" id="cardName">Akshay Saitwal</h3>
+                                    <p class="card-role" id="cardRole">Full Stack Developer</p>
+                                </div>
+                                <div class="card-footer">
+                                    <span class="card-status-dot"></span>
+                                    <span class="card-status-text" id="cardStatus">SYSTEM ONLINE</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="badge-label" id="badgeLabel">[Drag & Move Me!]</div>
+                </div>
+
+                <!-- Main Terminal Screen -->
+                <div class="terminal-panel">
+                    <div class="terminal-menu" id="terminalMenu">
+                        <span class="menu-label" id="menuLabel">CMD:</span>
+                        <button class="menu-btn" data-cmd="help">help</button>
+                        <span class="separator">|</span>
+                        <button class="menu-btn" data-cmd="about">about</button>
+                        <span class="separator">|</span>
+                        <button class="menu-btn" data-cmd="projects">projects</button>
+                        <span class="separator">|</span>
+                        <button class="menu-btn" data-cmd="skills">skills</button>
+                        <span class="separator">|</span>
+                        <button class="menu-btn" data-cmd="achievements">achievements</button>
+                        <span class="separator">|</span>
+                        <button class="menu-btn" data-cmd="contact">contact</button>
+                        <span class="separator">|</span>
+                        <button class="menu-btn" data-cmd="clear">clear</button>
+                    </div>
+
+                    <div class="terminal-body" id="terminalBody">
+                <div class="terminal-history" id="terminalHistory"></div>
+                <div class="achievements-container" id="achievementsContainer" style="display: none;">
+                    <div class="achievements-list" id="achievementsList"></div>
+                </div>
+                <div class="terminal-input-line">
+                    <span class="prompt-user" id="terminalPrompt">akshay@portfolio:~$</span>
+                    <span class="prompt-input-wrapper">
+                        <span class="typed-command" id="typedCommand"></span>
+                        <span class="terminal-cursor">█</span>
+                        <input type="text" class="hidden-input" id="hiddenInput" autofocus autocomplete="off" spellcheck="false">
+                    </span>
+                </div>
+            </div>
+                </div>
+            </div>
+
+            <!-- Terminal Footer Status Bar -->
+            <div class="window-status-bar">
+                <span class="status-left" id="statusLeft">akshay@portfolio:~$</span>
+                <span class="status-right" id="liveClock">21:00:00</span>
+            </div>
+        </div>
+        
+        <a href="https://github.com/akshau094" target="_blank" class="branding-link" id="brandingLink">github.com/akshau094</a>
+    </div>
+
+    <!-- Image Popup Modal -->
+    <div class="image-modal" id="imageModal" style="display: none;">
+        <div class="image-modal-content">
+            <span class="image-modal-close" id="imageModalClose">&times;</span>
+            <img id="imageModalImg" src="" alt="">
+            <div class="image-modal-nav">
+                <button class="image-modal-btn" id="imageModalPrev">&lt;</button>
+                <button class="image-modal-btn" id="imageModalNext">&gt;</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
